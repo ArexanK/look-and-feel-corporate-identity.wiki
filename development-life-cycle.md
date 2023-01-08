@@ -18,7 +18,6 @@ Bij het logo heb ik "mijn bibliotheek en naam[lid] toegevoegd om het duidelijk t
 ## Integreren
 
 De site staat online op Github en kan worden bekeken.
-[
-](https://arexank.github.io/look-and-feel-corporate-identity/)
+(https://arexank.github.io/look-and-feel-corporate-identity/)
 ## Testen
 Samen met mede studenten hebben we code review gedaan en elkaar websites getest. 
