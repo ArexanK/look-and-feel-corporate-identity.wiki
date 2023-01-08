@@ -21,5 +21,5 @@ De site staat online op Github en kan worden bekeken.
 
 
 ## Testen
-Ik heb de site laten testen en bekijken door een studiegenoot en de site is responsive.
+Samen met mede studenten hebben we code review gedaan en elkaar websites getest. 
 
