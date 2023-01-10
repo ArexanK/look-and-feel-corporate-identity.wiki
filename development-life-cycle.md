@@ -1,6 +1,7 @@
 ## Analyseren
 
-Tijdens de sprint review ontving ik van de opdrachtgever en mede studenten feedback voor eventuele aanpassingen aan mijn website. De feedback die ik kreeg was om mijn website meer responsive te maken en toegankelijk voor de gebruikers. Om de website makkelijker responsive te maken, heb ik besloten om helemaal opnieuw te beginnen met een mobile first-aanpak. Deze sprint staat in het teken van het toepassen van de huisstijl van OBA op mijn website, hoewel ik al enkele aanpassingen heb gedaan om de site in de stijl van OBA te maken.
+Deze sprint staat in het teken van het toepassen van de huisstijl van OBA op mijn website, hiervoor heb ik de fonts en de kleurencontrast aangepast naar Oba huisstijl. Opdrachtgever gaf aan dat wij aan de huisstijl van Oba moesten houden betreft fonts en kleuren. dit heb ik toegepast aan mijn website.  
+
 
 ## Ontwerp
 Hoewel het ontwerp al bestond en ik verder ging met dezelfde userstory, heb ik toch enkele kleine aanpassingen aan het ontwerp gemaakt. 
